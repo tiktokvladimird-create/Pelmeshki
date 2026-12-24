@@ -1,0 +1,42 @@
+{
+  "case_name": "Кейсик Андрюхи",
+  "price_stars": 2700,
+  "price_ton": null,
+  "prizes": {
+    "first_batch_items_1_to_3": {
+      "description": "Первые три NFT первой партии (по внешнему виду)",
+      "chance_each_percent": 4.789e-05
+    },
+    "second_batch_regular_nfts": {
+      "description": "NFT второй партии, кроме сигары, лошади и тортика",
+      "chance_each_percent": 6.0,
+      "note": "Количество таких NFT и точный список нужно сверить по изображениям перед production."
+    },
+    "cigar": {
+      "chance_percent": 0.5
+    },
+    "horse": {
+      "chance_percent": 0.5
+    },
+    "cake": {
+      "chance_percent": 0.5
+    },
+    "telegram_premium_1_year": {
+      "chance_percent": 5.99985633,
+      "note": "Не NFT; отдельный приз-подписка. Включать только если владелец подтверждает."
+    },
+    "remaining_nfts": {
+      "chance_each_percent": 4.0,
+      "note": "Пользователь назначил по 4% всем оставшимся NFT; точное количество и баланс процентов требуют сверки."
+    },
+    "dark_book": {
+      "chance_percent": 0.92985633
+    }
+  },
+  "important": [
+    "Пользователь сообщил, что всего 26 NFT в трёх партиях.",
+    "Telegram Premium — отдельный приз, не NFT.",
+    "Не утверждать, что сумма вероятностей ровно 100%: предыдущие подсчёты количества NFT в группах противоречат друг другу.",
+    "До production сверить точный список 26 NFT и пересчитать вероятности поштучно."
+  ]
+}
